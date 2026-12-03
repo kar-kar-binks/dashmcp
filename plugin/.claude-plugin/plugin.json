@@ -1,7 +1,7 @@
 {
     "name": "dashmcp",
     "displayName": "DashMCP",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Read and build your Dash visual workspace from Claude: dashboards, notes, media, collections and links.",
     "author": { "name": "DashMCP", "email": "kartik_shrivastava@brown.edu" },
     "homepage": "https://dashmcp.dev",
