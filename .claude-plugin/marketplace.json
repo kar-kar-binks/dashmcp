@@ -1,0 +1,15 @@
+{
+    "name": "dashmcp",
+    "owner": {
+        "name": "DashMCP",
+        "email": "kartik_shrivastava@brown.edu"
+    },
+    "plugins": [
+        {
+            "name": "dashmcp",
+            "source": "./plugin",
+            "description": "Read and build your Dash visual workspace from Claude."
+        }
+    ],
+    "description": "DashMCP: connect Claude to the Dash visual workspace."
+}
